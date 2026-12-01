@@ -187,4 +187,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://miamihurricanes.com/sports/football/schedule
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌀 Miami vs Wake Forest
+DTSTART:20261205T170000Z
+DTEND:20261205T203000Z
+DTSTAMP:20261201T015650Z
+UID:hurricanes-football-wmt-15964@cal.henrydoce.com
+SEQUENCE:0
+DESCRIPTION:Kickoff: 12:00 PM ET · 9:00 AM PT\nTV: ABC\nhttps://miamihurr
+ icanes.com/sports/football/schedule
+LAST-MODIFIED:20261201T015650Z
+LOCATION:Bank of America Stadium\, Charlotte\, N.C.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://miamihurricanes.com/sports/football/schedule
+END:VEVENT
 END:VCALENDAR
