@@ -202,4 +202,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://miamihurricanes.com/sports/football/schedule
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌀 Texas Tech @ Miami
+DTSTART:20261220T003000Z
+DTEND:20261220T040000Z
+DTSTAMP:20261206T202752Z
+UID:hurricanes-football-wmt-16010@cal.henrydoce.com
+SEQUENCE:0
+DESCRIPTION:Kickoff: 7:30 PM ET · 4:30 PM PT\nTV: TNT\, TBS\, truTV\nhttp
+ s://miamihurricanes.com/sports/football/schedule
+LAST-MODIFIED:20261206T202752Z
+LOCATION:Hard Rock Stadium
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://miamihurricanes.com/sports/football/schedule
+END:VEVENT
 END:VCALENDAR
