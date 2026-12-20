@@ -221,13 +221,13 @@ BEGIN:VEVENT
 SUMMARY:🌀 Miami vs Utah
 DTSTART:20261231T003000Z
 DTEND:20261231T040000Z
-DTSTAMP:20261220T120914Z
+DTSTAMP:20261220T213348Z
 UID:hurricanes-football-wmt-16053@cal.henrydoce.com
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Kickoff: 7:30 PM ET · 4:30 PM PT\nTV: TNT\nhttps://miamihurri
  canes.com/sports/football/schedule
-LAST-MODIFIED:20261220T120914Z
-LOCATION:State Farm Stadium\, Glendale\, Ariz.
+LAST-MODIFIED:20261220T213348Z
+LOCATION:State Farm Stadium / VRBO Fiesta Bowl\, Glendale\, Ariz.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://miamihurricanes.com/sports/football/schedule
